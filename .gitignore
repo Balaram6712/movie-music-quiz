@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/data/
+server/media/
+seed/raw/*
+!seed/raw/.gitkeep
+seed/songs.csv
+.DS_Store
